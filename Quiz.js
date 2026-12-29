@@ -60,14 +60,14 @@
         if (isCorrect) {
           score += 1;
           feedback.className = 'feedback correct';
-          feedback.textContent = `정답! ${q.explanation}`;
+          feedback.textContent = `〇 : ${q.explanation}`;
         } else {
           feedback.className = 'feedback wrong';
-          feedback.textContent = `오답. ${q.explanation}`;
+          feedback.textContent = `✕ : ${q.explanation}`;
         }
       });
 
-      summaryEl.textContent = `총점: ${score} / ${questions.length}`;
+      summaryEl.textContent = `Total : ${score} / ${questions.length}`;
     }
 
     document.getElementById('submit-btn').addEventListener('click', gradeQuiz);
