@@ -1,6 +1,6 @@
  body {
       font-family: "Montserrat", "Noto Sans KR", system-ui;
-      font-weight: 300;
+      font-weight: 400;
       font-size: 14px;
       font-style: normal;
       /*font-family: system-ui, -apple-system, sans-serif;*/
@@ -35,9 +35,9 @@
     .feedback {
       margin-top: 10px;
       font-size: 0.95rem;
-      font-weight: 600;
+      font-weight: 400;
     }
-    .correct { color: #fce8b2; }
+    .correct { color: #FFC8DD; }
     .wrong { color: #C1121F; }
     .actions {
       display: flex;
@@ -51,7 +51,8 @@
       background: #abc9fc;
       color: #111827;
       cursor: pointer;
-      font-weight: 700;
+      font-weight: 500;
+      font-size: 15px;
     }
     button.secondary {
       background: #e5e7eb;
@@ -59,6 +60,6 @@
     }
     #summary {
       margin-top: 18px;
-      font-size: 1.1rem;
-      font-weight: 700;
+      font-size: 17px;
+      font-weight: 500;
     }
