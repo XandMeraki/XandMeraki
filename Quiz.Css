@@ -1,0 +1,59 @@
+ body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 420px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+    }
+    .question-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .question-title {
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .option {
+      display: block;
+      margin: 6px 0;
+      cursor: pointer;
+    }
+    input[type='text'] {
+      width: 100%;
+      max-width: 320px;
+      padding: 8px 10px;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+    }
+    .feedback {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .correct { color: #15803d; }
+    .wrong { color: #b91c1c; }
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    button {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #111827;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button.secondary {
+      background: #e5e7eb;
+      color: #111827;
+    }
+    #summary {
+      margin-top: 18px;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
