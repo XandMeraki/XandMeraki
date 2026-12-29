@@ -1,6 +1,7 @@
  body {
       font-family: "Montserrat", "Noto Sans KR", system-ui;
-      font-weight: 400;
+      font-weight: 300;
+      font-size: 14px;
       font-style: normal;
       /*font-family: system-ui, -apple-system, sans-serif;*/
       max-width: 420px;
