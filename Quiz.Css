@@ -1,10 +1,4 @@
- body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 420px;
-      margin: 40px auto;
-      padding: 0 16px;
-      line-height: 1.5;
-    }
+
     .question-card {
       border: 1px solid #ddd;
       border-radius: 10px;
