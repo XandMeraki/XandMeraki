@@ -63,3 +63,16 @@
       font-size: 17px;
       font-weight: 500;
     }
+
+    .no-drag {
+      -webkit-user-select: none; /* Safari, Chrome */
+      -moz-user-select: none;    /* Firefox */
+      -ms-user-select: none;     /* 구버전 Edge/IE */
+      user-select: none;         /* 표준 */
+    }
+
+    .no-img-drag {
+      -webkit-user-drag: none;
+      user-drag: none;
+    }
+    
