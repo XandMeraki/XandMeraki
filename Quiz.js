@@ -74,3 +74,7 @@
     document.getElementById('reset-btn').addEventListener('click', renderQuiz);
 
     renderQuiz();  
+
+    document.addEventListener("contextmenu", function (e) {
+      e.preventDefault();
+    });
